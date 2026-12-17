@@ -1,9 +1,8 @@
 /* Rafeeq – Pet Adoption
-   Base styles for all pages (Phase 1 HTML/CSS only — no JS)
-   Properties from course Ch.3 CSS slides
+   Base styles for all pages
 */
 
-/* ----- Shared colors (use these on every page) ----- */
+/* ----- Shared colors ----- */
 /* Primary teal: #0f766e | Darker hover: #115e59 | Page bg: #ecfdf5 | Text: #1e293b | Card: #ffffff | Border: #94a3b8 */
 
 body {
